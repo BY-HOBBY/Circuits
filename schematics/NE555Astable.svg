@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-label="NE555 Timer — Astable Multivibrator">
+<defs>
+  <clipPath id="cardClip"><rect x="1" y="1" width="758" height="538" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#cardClip)">
+  <rect x="0" y="0" width="760" height="540" fill="#ffffff"/>
+  <rect x="0" y="0" width="760" height="68" fill="#f8fafc"/>
+  <line x1="0" y1="68" x2="760" y2="68" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="26" y="31" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0f172a">NE555 Timer — Astable Multivibrator</text>
+  <text x="26" y="53" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Classic free-running square-wave oscillator  •  f ≈ 1.44 / ((R1 + 2·R2) · C)</text>
+  <rect x="628" y="20" width="108" height="28" rx="14" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="682.0" y="39" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#0369a1" text-anchor="middle">BY-HOBBY</text>
+  <rect x="276" y="200" width="196" height="178" rx="6" fill="#f0f7ff" stroke="#0f4c81" stroke-width="2.6"/>
+  <text x="374.0" y="293.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" fill="#0f4c81" text-anchor="middle">NE555</text>
+  <text x="374.0" y="313.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="normal" fill="#475569" text-anchor="middle">Timer IC</text>
+  <path d="M 160.0 126.0 L 412.0 126.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="336.0" cy="126.0" r="4.2" fill="#1e293b"/>
+  <circle cx="412.0" cy="126.0" r="4.2" fill="#1e293b"/>
+  <path d="M 412.0 126.0 L 412.0 102.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 403.0 111.0 L 412.0 102.0" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 421.0 111.0 L 412.0 102.0" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="412.0" y="95.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">VCC</text>
+  <path d="M 336.0 126.0 L 336.0 200.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="336.0" y="220.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="middle">4  RST</text>
+  <path d="M 412.0 126.0 L 412.0 200.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="412.0" y="220.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="middle">8  VCC</text>
+  <path d="M 160.0 248.0 L 276.0 248.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="288.0" y="252.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="start">7  DISCH</text>
+  <circle cx="160.0" cy="248.0" r="4.2" fill="#1e293b"/>
+  <path d="M 160.0 330.0 L 276.0 330.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="288.0" y="334.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="start">6  THRES</text>
+  <circle cx="160.0" cy="330.0" r="4.2" fill="#1e293b"/>
+  <path d="M 336.0 378.0 L 336.0 416.0 L 222.0 416.0 L 222.0 330.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="222.0" cy="330.0" r="4.2" fill="#1e293b"/>
+  <text x="336.0" y="368.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="middle">2  TRIG</text>
+  <text x="412.0" y="368.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="middle">1  GND</text>
+  <path d="M 412.0 378.0 L 412.0 416.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 398.0 416.0 L 426.0 416.0" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 403.0 422.0 L 421.0 422.0" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 408.0 428.0 L 416.0 428.0" fill="none" stroke="#0f4c81" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 472.0 248.0 L 576.0 248.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="581.0" cy="248.0" r="5.0" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="460.0" y="252.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="end">OUT  3</text>
+  <text x="596.0" y="253.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="start">Output</text>
+  <rect x="516" y="272" width="134" height="48" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <path d="M 526.0 308.0 L 526.0 286.0 L 548.0 286.0 L 548.0 308.0 L 562.0 308.0 L 562.0 286.0 L 584.0 286.0 L 584.0 308.0 L 598.0 308.0 L 598.0 286.0 L 620.0 286.0 L 620.0 308.0 L 638.0 308.0" fill="none" stroke="#0f4c81" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 472.0 330.0 L 562.0 330.0 L 562.0 356.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="460.0" y="334.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="end">CTRL  5</text>
+  <path d="M 562.0 356.0 L 562.0 382.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 550.0 382.0 L 574.0 382.0" fill="none" stroke="#0f4c81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 550.0 390.0 L 574.0 390.0" fill="none" stroke="#0f4c81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 562.0 390.0 L 562.0 416.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="580.0" y="384.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="start">C1</text>
+  <text x="580.0" y="400.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#334155" text-anchor="start">10nF</text>
+  <path d="M 562.0 416.0 L 562.0 434.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 548.0 434.0 L 576.0 434.0" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 553.0 440.0 L 571.0 440.0" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 558.0 446.0 L 566.0 446.0" fill="none" stroke="#0f4c81" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 160.0 126.0 L 160.0 161.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="151.0" y="161.0" width="18.0" height="52.0" rx="1.5" fill="#fffdf5" stroke="#0f4c81" stroke-width="2.2"/>
+  <path d="M 160.0 213.0 L 160.0 248.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="142.0" y="186.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="end">R1</text>
+  <path d="M 160.0 248.0 L 160.0 266.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="151.0" y="266.0" width="18.0" height="46.0" rx="1.5" fill="#fffdf5" stroke="#0f4c81" stroke-width="2.2"/>
+  <path d="M 160.0 312.0 L 160.0 330.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="142.0" y="294.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="end">R2</text>
+  <path d="M 160.0 330.0 L 160.0 369.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 148.0 369.0 L 172.0 369.0" fill="none" stroke="#0f4c81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 148.0 377.0 L 172.0 377.0" fill="none" stroke="#0f4c81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 160.0 377.0 L 160.0 416.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="142.0" y="378.0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#0f172a" text-anchor="end">C</text>
+  <path d="M 160.0 416.0 L 160.0 434.0" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 146.0 434.0 L 174.0 434.0" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 151.0 440.0 L 169.0 440.0" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156.0 446.0 L 164.0 446.0" fill="none" stroke="#0f4c81" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380.0" y="492" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.8" font-style="italic" fill="#475569" text-anchor="middle">Select R1, R2, and C for your required output frequency and duty cycle. Typical supply: 5V–15V DC.</text>
+  <rect x="0" y="502" width="760" height="38" fill="#f8fafc"/>
+  <line x1="0" y1="502" x2="760" y2="502" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="26" y="526" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.2" fill="#475569">BY-HOBBY YouTube Channel  •  github.com/BY-HOBBY/Circuits</text>
+  <text x="734" y="526" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.2" fill="#475569" text-anchor="end">Redrawn for educational DIY demos  •  CC BY 4.0</text>
+</g>
+<rect x="1" y="1" width="758" height="538" rx="12" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+</svg>
